@@ -20,7 +20,7 @@ python train_model.py
 ```
 It prints test accuracy (should be about 0.85) and writes `model.joblib`.
 
-## 2. Run locally (this is also the backup for exam day)
+## 2. Run locally
 ```
 streamlit run app.py
 ```
